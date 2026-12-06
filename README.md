@@ -1,6 +1,6 @@
 # University ERP System
 
-A desktop-based **University Enterprise Resource Planning (ERP) system** designed to streamline academic and administrative workflows, including student enrollment, course management, grade recording, and user administration.
+A desktop-based **University ERP system** designed to streamline academic and administrative workflows, including student enrollment, course management, grade recording, and user administration.
 
 Built using **Java Swing, MySQL, and JDBC**, the application incorporates secure authentication, role-based access control, and a dual-database architecture to ensure data separation and integrity.
 
