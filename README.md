@@ -196,7 +196,3 @@ University-ERP/
 **Application hangs or crashes**
 - Check console logs for SQL errors and connection-related issues.
 - Inspect DAO logging output for further details.
-
----
-
-**Note:** The default test credentials are intended only for local testing. Change or remove sample credentials before deploying the application in a production environment.
